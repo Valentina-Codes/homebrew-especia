@@ -1,6 +1,6 @@
 cask "daywheel" do
   version "1.8.8"
-  sha256 "b580dddeb7067799d13d55adf3b4745e8ce7fc68046161d420fc041a0e5190ba"
+  sha256 "f927f2d944b32c99af311dbae0ca3acfa0f48ee97dfc503ee1bb127c4fc62641"
 
   url "https://www.getdaywheel.com/DayWheel-#{version}.dmg"
   name "DayWheel"
